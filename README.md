@@ -20,11 +20,11 @@ This project implements the AES-256 algorithm at the RTL level, covering both th
 - `aes_key_mem.v` — Key expansion / key schedule module generating round keys
 - `aes_sbox.v` — Substitution box (S-box) used during encryption
 - `aes_inv_sbox.v` — Inverse S-box used during decryption
-- `tb_aes_core.v` — Testbench for functional verification of `aes_core.v`
-
+- `tb_aes_core.v` — Testbench for functional verification of `aes_core.v` -
+- `es_gated.sdc — Synopsys Design Constraints (SDC) file specifying clock and timing constraints for synthesis
 ## Synthesis Results
 
-Synthesized using Cadence Genus and Synopsys Design Compiler. Reports reviewed for timing, area, and power to understand synthesis quality and design efficiency.
+Synthesized using Cadence Genus and Synopsys Design Compiler, with timing constraints defined in aes_gated.sdc. Reports reviewed for timing, area, and power to understand synthesis quality and design efficiency.
 
 ## Project Status
 
